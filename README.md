@@ -2,7 +2,7 @@
 
 ZCMCL 的根仓库，介绍并说明各组件各自的仓库地址。
 
-ZCMCL（ZeroCore Minecraft Launcher，零核）是一个 Minecraft 启动器项目：**内核完全自研**，界面观感与交互手感参照 PCL2-CE 独立实现，业务逻辑与数据全部由内核提供；不内嵌、不调用 PCL / HMCL / BMCL 的成品逻辑，也不逆向或复制其代码与资源。
+ZCMCL（ZeroCore Minecraft Launcher，零核我的世界启动器）是一个 Minecraft 启动器项目，**内核完全自研**，界面观感与交互手感参照 PCL2-CE 独立实现，业务逻辑与数据全部由内核提供；不内嵌、不调用 PCL / HMCL / BMCL 的成品逻辑，也不逆向或复制其代码与资源。
 
 ## 架构
 
